@@ -2,7 +2,7 @@
 # Welcome to HotPlotter
 
 ## What is HotPlotter?
-HotPlotter is the official client side plotting tool for www.hotplotter.com. It is the gateway between the webserver and your plotting computer. This allows the webserver to start plots remotely, in addition to showing the status of your current plots. It supports Windows and Linux.
+HotPlotter is the official client side plotting tool for https://www.hotplotter.com. It is the gateway between the webserver and your plotting computer. This allows the webserver to start plots remotely, in addition to showing the status of your current plots. It supports Windows and Linux.
 
 ## Installation
 * **Prerequisite**: Python 3.8+ (download [here](https://www.python.org/downloads/))
