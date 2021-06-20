@@ -6,8 +6,7 @@ HotPlotter is the official client side plotting tool for www.hotplotter.com. It 
 
 ## Installation
 * **Prerequisite**: Python 3.8+ (download [here](https://www.python.org/downloads/))
-* Download the attached plotter zip file through this repository. (download [here]
-(https://github.com/sbsos/hotplotterclient/releases/tag/rel-v1))
+* Download the attached plotter zip file through this repository. (download [here](https://github.com/sbsos/hotplotterclient/releases/tag/rel-v1))
 * Open up the command prompt, and navigate to the folder with the setup.py file. Enter: 
 ```python
 pip install . --user
