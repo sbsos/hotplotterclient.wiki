@@ -13,7 +13,7 @@ pip install . --user
 ```
 
 ## Setup Remote Plotting
-* Go to www.hotplotter.com
+* Go to https://www.hotplotter.com
 * Create a new account and login.
 * Click on your account name, and click Plotters.
 * Create a new Plotter by clicking the "Add Plotter" button. 
@@ -43,7 +43,7 @@ python controller.py
 
 
 ## Starting New Plots Remotely
-* Go to www.hotplotter.com.
+* Go to https://www.hotplotter.com.
 * Login
 * Click on Plots tab(It can take a couple of minutes for your plotting rigs/plots to become visible on the server)
 * Click Add
