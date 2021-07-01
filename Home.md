@@ -48,6 +48,9 @@ python controller.py
 * Click on Plots tab(It can take a couple of minutes for your plotting rigs/plots to become visible on the server)
 * Click Add
 
+## Issues:
+* With **MadMax**, if manually entering in drive destinations, you must append a '/' after entering the drive. For example, if you're using a mounted path such as C:/PlotDriveX, it must be entered as C:/PlotDriveX/
+
 ## Notes:
 * Farm Key: Available options are the farm key(s) that you added previously.
 * Pool Key: Available options are the pool key(s) that you added previously.
