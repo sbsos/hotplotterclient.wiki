@@ -50,6 +50,7 @@ python controller.py
 
 ## Issues:
 * With **MadMax**, if manually entering in drive destinations, you must append a '/' after entering the drive. For example, if you're using a mounted path such as C:/PlotDriveX, it must be entered as C:/PlotDriveX/
+* Recommend Chrome browser for both Windows and Linux. This will allow hard-drive selection to auto populate without typing in the drive. Any alphabetized drive on Windows, and any mounted Linux drive will become auto-populated.
 
 ## Notes:
 * Farm Key: Available options are the farm key(s) that you added previously.
