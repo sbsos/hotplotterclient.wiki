@@ -15,7 +15,7 @@ pip install . --user
 ## Setup Remote Plotting
 * Go to https://www.hotplotter.com
 * Create a new account and login.
-* Click on your account name, and click Plotters.
+* Click on the arrow in the top right corner, and click Plotters.
 * Create a new Plotter by clicking the "Add Plotter" button. 
 * Copy the GUID down that it creates(ie: XXXXXXXXXX-XXXX-XXXX-XXXXXXXXXXX)
 * Click on Keys, and add your **Public** farm key, and pool key.
