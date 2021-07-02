@@ -51,7 +51,7 @@ python controller.py
 ## Issues:
 * Recommend Chrome browser for both Windows and Linux. This will allow hard-drive selection to auto populate without typing in the drive. Any alphabetized drive on Windows, and any mounted Linux drive will become auto-populated.
 * MadMax phased parallel plotting is off. Instead of starting a parallel plot after phase 1 is done, it'll start it after phase 2 is done. Will fix this in next release version.
-* When plotting with linux, it is very important to make sure you're not attempting to plot to a mounted location that requires root(ie: /), or anywhere that requires sudo permissions(unless that is in your intention).
+* When plotting with Linux, it is very important to not plot to a mounted location that requires root(ie: /), or anywhere that requires sudo permissions(unless that is in your intention).
 
 ## Notes:
 * Farm Key: Available options are the farm key(s) that you added previously.
