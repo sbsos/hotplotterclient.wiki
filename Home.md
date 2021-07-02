@@ -41,17 +41,16 @@ cd C:\Users\Username\AppData\Local\chia-blockchain\app-1.X.X\resources\app.asar.
 python controller.py
 ```
 
+## Important Issues Before Starting Plots Remotely:
+* Recommend Chrome browser for both Windows and Linux. This will allow hard-drive selection to auto populate without typing in the drive. Any alphabetized drive on Windows, and any mounted Linux drive will become auto-populated.
+* MadMax phased parallel plotting is off. Instead of starting a parallel plot after phase 1 is done, it'll start it after phase 2 is done. Will fix this in next release version.
+* When plotting with Linux, it is very important to not plot to a mounted location that requires root(ie: /), or anywhere that requires sudo permissions(unless that is in your intention). The same is true for the root directory of Windows(ie: C:/).
 
 ## Starting New Plots Remotely
 * Go to https://www.hotplotter.com.
 * Login
 * Click on Plots tab(It can take a couple of minutes for your plotting rigs/plots to become visible on the server)
 * Click Add
-
-## Issues:
-* Recommend Chrome browser for both Windows and Linux. This will allow hard-drive selection to auto populate without typing in the drive. Any alphabetized drive on Windows, and any mounted Linux drive will become auto-populated.
-* MadMax phased parallel plotting is off. Instead of starting a parallel plot after phase 1 is done, it'll start it after phase 2 is done. Will fix this in next release version.
-* When plotting with Linux, it is very important to not plot to a mounted location that requires root(ie: /), or anywhere that requires sudo permissions(unless that is in your intention).
 
 ## Notes:
 * Farm Key: Available options are the farm key(s) that you added previously.
