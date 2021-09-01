@@ -15,6 +15,9 @@ A user made a video just to help with installation due to some confusing parts. 
 ```python
 pip install . --user
 ```
+**If that did not work:**
+Try:
+```python -m pip install . --user```
 
 ## Setup Remote Plotting
 * Go to https://www.hotplotter.com
