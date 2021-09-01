@@ -35,7 +35,7 @@ cd C:\Users\Username\AppData\Local\chia-blockchain\app-1.X.X\resources\app.asar.
 ## Make sure you have the chia/and or madmax executable in your system path! Otherwise you will receive a file not found error.
 * Go to Environment Variables under System Properties
 * Click Path, and then Click New.
-* Click Browse, and add the path: C:\Users\Username\AppData\Local\chia-blockchain\app-1.X.X\resources\app.asar.unpacked\daemon
+* Click Browse, and edit the path to include: C:\Users\Username\AppData\Local\chia-blockchain\app-1.X.X\resources\app.asar.unpacked\daemon
 * When you update Chia version, you will have to repeat this step.
 
 ## Starting User Agent
