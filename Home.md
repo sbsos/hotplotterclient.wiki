@@ -10,7 +10,7 @@ A user made a video just to help with installation due to some confusing parts. 
 
 ## Installation
 * **Prerequisite**: Python 3.8+ (download [here](https://www.python.org/downloads/))
-* Download the attached plotter zip file through this repository. (download [here](https://github.com/sbsos/hotplotterclient/releases/tag/2.0))
+* Download the attached plotter zip file through this repository. (download [here](https://github.com/sbsos/hotplotterclient/releases/tag/v4.0))
 * Open up the command prompt, and navigate to the folder with the setup.py file. Enter: 
 ```python
 pip install . --user
