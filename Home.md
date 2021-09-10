@@ -19,7 +19,9 @@ pip install . --user
 Try:
 ```python -m pip install . --user```
 
-```If you are still having issues feel free to reach out to us [here](https://discord.gg/YV4swkP5qU).```
+```
+If you are still having issues feel free to reach out to us ([here](https://discord.gg/YV4swkP5qU))
+```
 
 ## Setup Remote Plotting
 * Go to https://www.hotplotter.com
